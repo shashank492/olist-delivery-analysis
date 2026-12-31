@@ -24,6 +24,19 @@ Python (pandas), MySQL, Excel, Power BI
 3. Alert on monthly late-rate jumps and add capacity before peaks.
 
 
+## 📊 Power BI Dashboard Screenshots
+
+### Dashboard 1
+![Dashboard 1](screenshots/Screenshot%202026-12-31%20122016.png)
+
+### Dashboard 2
+![Dashboard 2](screenshots/Screenshot%202026-12-31%20122025.png)
+
+### Dashboard 3
+![Dashboard 3](screenshots/Screenshot%202026-12-31%20122034.png)
+
+
+
 
 ## Limitations
 These are associations, not proof of cause. The data does not show why the Feb-Mar 2018 spike happened.
